@@ -1,0 +1,46 @@
+/* Custom styles for the Inter font and smooth transitions */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f7f7;
+}
+
+/* Product Card Hover Effect */
+.card-transition {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.card-transition:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Custom scrollbar styling for a cleaner look */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: #9ca3af; /* Gray-400 */
+    border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #e5e7eb; /* Gray-200 */
+}
+
+/* Swiper custom styling to ensure colors match theme and visibility */
+.swiper-button-next, .swiper-button-prev {
+    color: white !important;
+    text-shadow: 0 0 5px rgba(0,0,0,0.5);
+    transition: opacity 0.2s;
+}
+.swiper-pagination-bullet-active {
+    background: #4f46e5 !important; /* Matches 'primary' color */
+}
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.swiper {
+    width: 100%;
+    height: 450px; /* Fixed height for consistent look in modal */
+}

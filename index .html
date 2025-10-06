@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern E-Commerce Showcase</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Swiper CSS (REQUIRED for Carousel styling) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- Link to Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <script>
+        // Tailwind Configuration must remain here to configure the CDN script immediately
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#4f46e5', /* Indigo 600 */
+                        'secondary': '#10b981', /* Emerald 500 */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-primary">
+                Acme Store <span class="text-sm text-gray-500 font-medium ml-2">Showcase</span>
+            </h1>
+            <div class="hidden sm:block">
+                <button class="flex items-center space-x-2 text-gray-700 hover:text-primary transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <span class="font-semibold">Cart (0)</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Product Section -->
+    <main class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-gray-800 mb-2">Our Curated Collection</h2>
+        <p class="text-gray-600 mb-8">High-quality goods designed for the modern lifestyle.</p>
+
+        <!-- Category Filters -->
+        <div id="filter-container" class="flex flex-wrap gap-3 mb-10 p-4 bg-white rounded-xl shadow-md">
+            <!-- Filter buttons will be populated here by JavaScript -->
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            <!-- Product cards will be rendered here -->
+        </div>
+
+    </main>
+
+    <!-- Product Detail Modal (Hidden by default) -->
+    <div id="product-modal-overlay" class="fixed inset-0 bg-gray-900 bg-opacity-75 z-50 flex items-center justify-center p-4 hidden transition-opacity duration-300" onclick="closeModal()">
+        <div id="product-modal" class="bg-white rounded-xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
+            <!-- Close button is part of the modal structure -->
+            <div class="flex justify-end p-4">
+                <button onclick="closeModal()" class="text-gray-400 hover:text-gray-700 transition">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div id="modal-content" class="p-8 pt-0">
+                <!-- Dynamic content placeholder -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Swiper JS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- Link to Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
