@@ -1,2 +1,3 @@
-# E-COMMERCE-PRODUCT-SHOWCASE-
-Small businesses need an online product display without complex backends. This project creates a simple, attractive product gallery with filtering and modal views. It helps businesses highlight their offerings clearly and attractively.
+# IBM SkillsBuild 6-Week Internship on Front End Web Development 
+
+This repository documents the capstone project completed during the **IBM SkillsBuild 6-Weeks Internship on Front End Web Development**. This program is a collaborative initiative by the **Edunet Foundation**, **AICTE**, and **IBM SkillsBuild**.
